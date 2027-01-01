@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Architecture-KMP%20%2B%20MVVM-10B981" alt="KMP + MVVM" />
   <img src="https://img.shields.io/badge/Database-Room%20KMP%20v6-22D3EE" alt="Room KMP v6" />
   <img src="https://img.shields.io/badge/AI-Gemini%20Nano%20%2B%20Cloud%20BYOK-0EA5E9" alt="Hybrid AI Coach" />
-  <img src="https://img.shields.io/badge/Min%20SDK-26%20%7C%20Target%20SDK-37-3DDC84?logo=android&logoColor=white" alt="Android SDK" />
+  <img src="https://img.shields.io/badge/Android%20SDK-26%20%E2%80%93%2037-3DDC84?logo=android&logoColor=white" alt="Android SDK 26–37" />
 </p>
 
 ---
